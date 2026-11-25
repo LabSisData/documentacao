@@ -2,7 +2,11 @@
 
 Este repositório reúne as especificações de design, funcionalidade, arquitetura, segurança, privacidade, acessibilidade, SEO, testes e publicação do **LSD-SITE** (Laboratório de Sistemas e Dados do IFCE Campus Maranguape).
 
-## Documento principal
+## Padrão transversal vigente — 25/11/2026
+
+**[LSD — Padrão geral de desenvolvimento de sistemas](docs/LSD-PADRAO-GERAL-DE-SISTEMAS.md)** é a leitura inicial para todos os sistemas do laboratório, existentes e futuros. Define a identidade cromática atual, os requisitos Q01–Q14 e os limites da adequação visual. Em caso de conflito com orientações antigas de aparência ou qualidade transversal, prevalece o novo padrão. Não autoriza reescrita, publicação ou deploy de aplicações.
+
+## Documento específico do portal (histórico)
 
 📘 **[LSD 2.0 — Especificação-Mestre de Produto, Design e Engenharia](docs/LSD-2.0-ESPECIFICACAO-MESTRE.md)**
 
