@@ -11,6 +11,7 @@ Laboratório de Sistemas e Dados, IFCE Campus Maranguape. Manual de referência 
 | [Sistemas internos](docs/REQUISITOS-SISTEMAS-INTERNOS.md) | Requisitos de SIENA, SISGECE, Corrige Aí e equivalentes |
 | [LSD-SITE](docs/sistemas/LSD-SITE.md) | Mapa do código e manutenção do portal |
 | [SIENA](docs/sistemas/SIENA.md) | Mapa do código, regras de negócio e manutenção |
+| [Como atualizar a documentação](docs/ATUALIZACAO-DA-DOCUMENTACAO.md) | Procedimento obrigatório, responsabilidades e critérios de entrega |
 | [Manutenção e continuidade](docs/CONTINUIDADE.md) | Rotina de trabalho, revisão, documentação e passagem de conhecimento |
 | [Galeria e componentes](assets/README.md) | Referências visuais e arquivos reutilizáveis |
 
@@ -24,3 +25,7 @@ Laboratório de Sistemas e Dados, IFCE Campus Maranguape. Manual de referência 
 | Corrige Aí | Consultar código e manual próprio |
 
 A revisão consultada identifica o código usado como referência, não a versão implantada. Antes de alterar uma funcionalidade, confira a branch atual, os testes e o contrato efetivo. A documentação deve acompanhar o código aprovado. Use dados sintéticos, preserve regras e permissões, e não publique credenciais, bases reais ou informações escolares.
+
+## Manter este acervo
+
+A documentação faz parte de toda entrega de código. Antes de concluir um PR, siga o [procedimento de atualização](docs/ATUALIZACAO-DA-DOCUMENTACAO.md) e use o [modelo de registro](docs/modelos/ATUALIZACAO-DOCUMENTAL.md). Atualize os manuais afetados junto com a implementação aprovada; retire do conteúdo vigente instruções que deixaram de se aplicar. A liderança aprova mudanças de padrões comuns.

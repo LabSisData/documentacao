@@ -110,3 +110,7 @@ O método HTTP e as permissões de cada operação estão em web.py. Não conver
 - Alteração de interface: manter sidebar, tabelas, formulário, estado de foco, feedback, impressão, responsividade e permissões. Verificar JS assíncrono e respostas atrasadas.
 - Atualize versao.py para mudança de produto aprovada, README e mapa de manutenção quando houver novo módulo, rota ou regra. Registre comandos, testes, configuração e riscos.
 - CI deve passar na revisão entregue. A liderança autoriza integração e implantação; preserve volumes e segredos.
+
+## Atualização deste manual
+
+Em cada alteração, revise o mapa de código, as regras e os cuidados afetados. Atualize a referência da revisão somente após conferir o commit integrado. Siga o [procedimento de atualização documental](../ATUALIZACAO-DA-DOCUMENTACAO.md) e use o [modelo de registro](../modelos/ATUALIZACAO-DOCUMENTAL.md) no PR.

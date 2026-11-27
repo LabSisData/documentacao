@@ -98,3 +98,7 @@ Em backend/app.py, User representa contas; Project e ProjectDocument representam
 3. Execute regressões de login/logout, catálogos, dashboard, downloads, administração e tema conforme impacto. Rode CI e compare Lighthouse da home em condições equivalentes.
 4. Atualize este mapa quando criar/mover módulo, rota ou modelo; acrescente comandos de reprodução, configuração necessária, migração e rollback. Inclua capturas sintéticas quando alterar interface.
 5. Entregue o PR e os resultados para revisão. A liderança cuida da integração de produção.
+
+## Atualização deste manual
+
+Em cada alteração, revise o mapa de código, as regras e os cuidados afetados. Atualize a referência da revisão somente após conferir o commit integrado. Siga o [procedimento de atualização documental](../ATUALIZACAO-DA-DOCUMENTACAO.md) e use o [modelo de registro](../modelos/ATUALIZACAO-DOCUMENTAL.md) no PR.

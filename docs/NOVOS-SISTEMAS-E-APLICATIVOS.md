@@ -75,3 +75,5 @@ Definir OpenAPI ou contrato equivalente, versionamento, autenticação, autoriza
 O projeto deve instalar e executar a partir de um checkout limpo com dados sintéticos. CI executa testes, lint/sintaxe e auditoria de dependências. Demonstrar fluxos principais, permissões negativas, recuperação de falhas e acessibilidade. Para persistência, testar migração e restore isolado. Documentar APIs, variáveis, estrutura, versão, riscos e rollback. Não liberar com falha crítica, vazamento, perda de dados ou autorização quebrada.
 
 O desenvolvedor entrega código e evidências; a liderança/TI integra DNS, proxy, certificados, segredos, serviços externos, publicação e operação. Consulte [continuidade](CONTINUIDADE.md) para o checklist de atualização.
+
+Inclua o novo sistema no índice central e crie seu manual em docs/sistemas/. A partir da primeira entrega, siga o [procedimento obrigatório de atualização documental](ATUALIZACAO-DA-DOCUMENTACAO.md) e use o [modelo de PR](modelos/ATUALIZACAO-DOCUMENTAL.md).

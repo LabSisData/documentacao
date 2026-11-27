@@ -1,5 +1,7 @@
 # Continuidade do conhecimento
 
+A atualização documental é parte obrigatória da entrega. Siga o [procedimento de atualização da documentação](ATUALIZACAO-DA-DOCUMENTACAO.md) e o [modelo de registro no PR](modelos/ATUALIZACAO-DOCUMENTAL.md).
+
 ## Entrada de novo membro
 
 1. Solicite acesso ao repositório correto. Leia README, manual específico, identidade e segurança. Confirme responsável e escopo.
@@ -19,7 +21,7 @@ Crie docs/decisoes/AAAA-MM-DD-assunto.md no repositório do projeto. Registre pr
 - [ ] Testes de unidade, integração, segurança e regressão conforme risco.
 - [ ] Desktop/mobile, teclado e estados verificados; capturas sintéticas.
 - [ ] Migração e rollback documentados; sem operação destrutiva não aprovada.
-- [ ] Manual e comandos atualizados, riscos conhecidos e CI verificados.
+- [ ] Manual e comandos atualizados, riscos conhecidos e CI verificados; PR central relacionado quando necessário.
 - [ ] Nenhum dado pessoal, segredo ou banco real entrou no Git.
 - [ ] Publicação e implantação autorizadas separadamente.
 

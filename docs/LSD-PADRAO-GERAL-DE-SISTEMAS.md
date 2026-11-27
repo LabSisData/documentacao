@@ -1,6 +1,6 @@
 # LSD — Padrão geral de desenvolvimento de sistemas
 
-**Versão 2.0 | 27/11/2026 | Laboratório de Sistemas e Dados / IFCE Campus Maranguape**
+**Versão 2.1 | 27/11/2026 | Laboratório de Sistemas e Dados / IFCE Campus Maranguape**
 
 Consulte a [identidade visual atual](IDENTIDADE-VISUAL.md), os [requisitos internos](REQUISITOS-SISTEMAS-INTERNOS.md) e o [manual de segurança](SEGURANCA-E-QUALIDADE.md). Consulte também [Novos sistemas e aplicativos](NOVOS-SISTEMAS-E-APLICATIVOS.md).
 
@@ -85,7 +85,7 @@ Headers: validar TLS e redirecionamentos sem loop, confiança no proxy e impacto
 4. Testes: suíte original e regressões, fluxos críticos com dados sintéticos, segurança negativa, privacidade, teclado, contraste, zoom, desempenho e capacidade. Nunca inventar teste. Para sistema novo, incluir testes unitários/integração/E2E conforme risco.
 5. Operação: backup e restauração verificados, health/readiness, configuração de produção, plano de rollback; preservar volumes, não reiniciar vizinhos ou presumir portas. Publicação por fluxo de revisão autorizado; produção exige aprovação separada.
 6. Gate NO-GO: regressão, vazamento, falha de autorização, perda de dados, coleta sem consentimento, alteração estrutural não aprovada, proxy/TLS não homologado ou backup/rollback crítico ausente.
-7. Entrega: relatório com commit, arquivos, diff, comandos, resultados, screenshots, riscos, pendências e responsável. Atualizar documentação e memória local; sincronização remota exige autorização. Nenhum agente deve publicar ou implantar por conta própria.
+7. Entrega: relatório com commit, arquivos, diff, comandos, resultados, screenshots, riscos, pendências e responsável. Atualizar os documentos afetados conforme o [procedimento de atualização documental](ATUALIZACAO-DA-DOCUMENTACAO.md). O aceite exige revisão da documentação ou justificativa de ausência de impacto; sincronização remota exige autorização. Nenhum agente deve publicar ou implantar por conta própria.
 
 ## 8. Aplicação do padrão
 
