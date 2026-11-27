@@ -11,8 +11,8 @@
 | [natal-assets.webp](natal-assets.webp) | Prancha de recursos sazonais |
 | [grinch.svg](grinch.svg) | Arte do SIENA |
 | [siena-logo.png](siena-logo.png) | Marca original |
-| [capturas/lsd-home.webp](capturas/lsd-home.webp) | Miniatura recortada de captura real de 26/11, antes do SEO atualizado |
+| [capturas/lsd-home.webp](capturas/lsd-home.webp) | Referência visual recortada da home (26/11) |
 | [capturas/lsd-footer.webp](capturas/lsd-footer.webp) | Miniatura recortada do rodapé real |
 | [capturas/siena-grinch-prototipo.webp](capturas/siena-grinch-prototipo.webp) | Protótipo funcional com dados fictícios |
 
-Miniaturas históricas não comprovam implantação atual. A demonstração do Grinch não é uma captura de produção. Adicionar capturas de homologação da SIENA com dados sintéticos conforme [continuidade](../docs/CONTINUIDADE.md). As fontes estão fixadas nos commits do [README](../README.md).
+As imagens são exemplos de interface, não comprovação de implantação. A demonstração do Grinch não é uma captura de produção. Adicionar capturas de homologação da SIENA com dados sintéticos conforme [continuidade](../docs/CONTINUIDADE.md). Os commits consultados estão no [README](../README.md).

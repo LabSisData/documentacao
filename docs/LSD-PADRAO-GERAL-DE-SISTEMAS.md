@@ -1,8 +1,8 @@
 # LSD — Padrão geral de desenvolvimento de sistemas
 
-**Versão 1.1 | 27/11/2026 | Laboratório de Sistemas e Dados — IFCE Campus Maranguape**
+**Versão 2.0 | 27/11/2026 | Laboratório de Sistemas e Dados / IFCE Campus Maranguape**
 
-Consulte a [identidade visual atual](IDENTIDADE-VISUAL.md), os [requisitos internos](REQUISITOS-SISTEMAS-INTERNOS.md) e o [manual de segurança](SEGURANCA-E-QUALIDADE.md). As métricas históricas de 25/11 não são resultados atuais.
+Consulte a [identidade visual atual](IDENTIDADE-VISUAL.md), os [requisitos internos](REQUISITOS-SISTEMAS-INTERNOS.md) e o [manual de segurança](SEGURANCA-E-QUALIDADE.md). Consulte também [Novos sistemas e aplicativos](NOVOS-SISTEMAS-E-APLICATIVOS.md).
 
 Diretriz técnica transversal para aplicações existentes e futuras: portais, sistemas administrativos, educacionais, aplicativos web e APIs. Referência cromática: home oficial https://lsd.maranguape.ifce.edu.br/. Destinatários: desenvolvedores, agentes de IA, revisores e responsáveis técnicos. Documento de desenvolvimento solicitado pelo responsável; não constitui laudo de conformidade ou política institucional homologada.
 
@@ -12,10 +12,9 @@ Diretriz técnica transversal para aplicações existentes e futuras: portais, s
 - Preservar regras de negócio, dados, cálculos, APIs, autenticação, permissões, IDs/classes funcionais, banco, integrações e stack. Não reescrever nem copiar a hero do portal. Ondas e mascotes isolados podem ser reutilizados mediante aprovação visual, conforme a biblioteca de exemplos.
 - Melhorias técnicas em etapa e commits separados. Mudanças estruturais, funcionais ou de segurança que alterem contratos exigem análise e autorização próprias. Sistemas novos podem propor arquitetura e layout adequados ao seu produto, com aprovação e documentação.
 - Não introduzir conteúdo fictício, métricas inventadas, dependências supérfluas ou padrões genéricos de interface. Preferir ativos reais e licenciados, componentes existentes e evolução incremental.
-- Este guia prevalece sobre orientações cromáticas e transversais antigas conflitantes. A especificação LSD 2.0 é histórica/específica do portal; seus planos não são autorização para reintroduzir funcionalidades rejeitadas em 22/11/2026.
 
 ## 2. Identidade visual
-Tokens de referência extraídos de src/css/home.css, styles.css e consentimento.css do LSD-SITE (main ddfacd0, 25/11/2026).
+Tokens de referência definidos em [identidade visual](IDENTIDADE-VISUAL.md).
 
 | Token | HEX | Uso |
 |---|---|---|
@@ -68,13 +67,9 @@ Aplicar tokens por CSS local, mantendo a geometria dos componentes. Header/sideb
 
 Sistemas mistos classificam cada rota, não apenas o domínio. Login, dashboard, dados de alunos, operações financeiras/escolares, relatórios, APIs privadas e anexos restritos não devem ser indexados nem rastreados. Nunca exponha ambientes de homologação ou dados reais a ferramentas externas. Marcar não aplicável com justificativa; não perseguir SEO 100 em páginas privadas.
 
-## 5. Integrações Google e privacidade
-1. Validar finalidade, titularidade institucional, contatos, domínio real e permissão. Não reutilizar IDs GA4/GTM ou tokens de verificação do portal sem aprovação. Conta institucional, sem senhas em repositórios.
-2. Para páginas públicas aprovadas, carregar medição somente após aceite. Consent defaults analytics_storage, ad_storage, ad_user_data e ad_personalization denied; conceder apenas analytics_storage após aceite. Sem publicidade, dados fornecidos pelo usuário ou coleta automática desnecessária.
-3. Tag Google com send_page_view=false e evento page_view acionado explicitamente. Se usar convenção LSD, evento lsd_page_view e lsd_interaction, DLV lsd_event_name, page_location, page_title, page_referrer; project_slug apenas quando público e permitido. Não copiar eventos internos. GTM deve exigir analytics_storage. Preview admite gtm_debug numérico único apenas em URLs públicas e consentidas; não liberar parâmetros arbitrários.
-4. Preferências próprias por sistema; cookies com nomes distintos e escopo restrito. Portas diferentes não isolam cookies no mesmo host; localStorage é por origem. Não compartilhar sessões ou consentimento sem desenho aprovado. Revogar medição e limpar cookies próprios identificados.
-5. Testar aceite, recusa, revogação, ausência de dados sensíveis, duplicação e hits reais em Tag Assistant/DebugView/Tempo real. Validar configuração externa e publicar contêiner só após autorização. Search Console: confirmar verificação e indexação de conteúdo público. Não tratar noindex/robots como proteção de acesso.
-6. Política de privacidade e canal de direitos aprovados pelo IFCE; cookies essenciais independentes. Revisar transferências e terceiros. Não rastrear menores, alunos, consumo, notas, presença, solicitações ou decisões administrativas.
+## 5. Privacidade e integrações externas
+
+A aplicação deve funcionar sem ferramentas de medição opcional. Apenas portais públicos elegíveis podem usar Analytics/GTM mediante finalidade aprovada e consentimento aplicável. Não compartilhar propriedades, IDs, sessões ou cookies entre sistemas. Não medir operações escolares, dados de alunos ou conteúdo administrativo. O desenvolvedor implementa os controles e testes; a liderança/TI integra serviços externos e configura a infraestrutura. Consulte [segurança](SEGURANCA-E-QUALIDADE.md) e o manual específico do portal.
 
 ## 6. Engenharia, desempenho e segurança
 Metas públicas: desempenho >=90, acessibilidade/boas práticas/SEO elegível >=95; LCP <=2,5s, INP <=200ms (dados reais), CLS <=0,1; FCP <=1,8s, TBT <=200ms, Speed Index <=3,4s. Medir três vezes por dispositivo, comparar medianas com baseline, distinguir laboratório de CrUX. Não prometer nota. Em APIs, definir SLOs de latência p95, taxa de erro e carga conforme capacidade real, sem impor números arbitrários.
@@ -92,13 +87,10 @@ Headers: validar TLS e redirecionamentos sem loop, confiança no proxy e impacto
 6. Gate NO-GO: regressão, vazamento, falha de autorização, perda de dados, coleta sem consentimento, alteração estrutural não aprovada, proxy/TLS não homologado ou backup/rollback crítico ausente.
 7. Entrega: relatório com commit, arquivos, diff, comandos, resultados, screenshots, riscos, pendências e responsável. Atualizar documentação e memória local; sincronização remota exige autorização. Nenhum agente deve publicar ou implantar por conta própria.
 
-## 8. Exemplos e referência histórica
-- LSD-SITE: Flask, HTML/CSS/JS; fonte cromática e técnica. Commits faf81ab (SEO/segurança), 4d15ab3 (consentimento/preview), 978d6f0 (eventos), ddfacd0 (otimização). PSI mobile 25/11: 84 desempenho, 100 acessibilidade, 96 boas práticas, 100 SEO; LCP 3,6s, FCP 2,0s, TBT 30ms, CLS 0,075, Speed Index 4,7s. Search Console sitemap 13 páginas; GA4 recebeu dados, tags dispararam em preview. Publicação final GTM V2, recusa, PSI pós-deploy e homologação completa não comprovados.
-- SIENA: Flask/Jinja/MySQL, CSS flask_app/siena/static/siena.css; base.html para metadados, preservando Jinja/CSRF. Não alterar cálculos, saldos, tolerância de substituição, calendário, pedidos, relatórios ou permissões. Verde semântico permanece.
-- SISGECE: Express/PostgreSQL, CSS frontend/assets/css/app.css, admin-login.css, admin-dashboard.css; preservar formulários, aprovar/reprovar, JWT e fluxos escolares; não inferir portas a partir de documentos antigos.
-- Simulados ENEM e futuros sistemas: inventariar tecnologia e rotas reais; aplicar o mesmo checklist sem copiar arquitetura nem rastrear notas, redações ou dados escolares. Nenhuma implantação nesses sistemas é comprovada por este guia.
+## 8. Aplicação do padrão
 
-## 9. Prompt de execução e manutenção
-Leia este padrão e a documentação do projeto. Inspecione o código real e classifique as rotas. Se o sistema existir, faça primeiro apenas adequação cromática: fundos, cores, bordas, sombras, contraste e estados, sem mudar layout, estrutura, funções, dados, permissões ou regras. Depois audite Q01–Q14 e implemente somente as melhorias técnicas aplicáveis e autorizadas em commits separados. Não instale Analytics ou indexação em áreas internas. Use skills pertinentes, testes com dados sintéticos, comparação antes/depois e evidências reais. Registre pendências, riscos, rollback e status; solicite autorização antes de mudanças funcionais, push e deploy. Atualize documentação e memória local.
-
-Referências: [portal](https://lsd.maranguape.ifce.edu.br/), [código LSD-SITE](https://github.com/LabSisData/LSD-SITE), [especificação histórica](LSD-2.0-ESPECIFICACAO-MESTRE.md). Acompanhar revisão vigente deste arquivo no repositório LabSisData/documentacao. O [manual da SIENA](sistemas/SIENA.md) integra este acervo. SISGECE e Corrige Aí seguem os requisitos internos e seus próprios manuais. Não divulgar segredos ou dados internos. A publicação deste padrão não autoriza alterações de código ou deploy de nenhum sistema.
+- [LSD-SITE](sistemas/LSD-SITE.md): portal público e área autenticada; aplicar SEO somente a conteúdo público.
+- [SIENA](sistemas/SIENA.md): sistema operacional interno; preservar regras financeiras e dados escolares.
+- SISGECE, Corrige Aí e novos sistemas internos: seguir [requisitos internos](REQUISITOS-SISTEMAS-INTERNOS.md).
+- Novos sites, aplicativos móveis, PWA e APIs: seguir [arquitetura e critérios de entrega](NOVOS-SISTEMAS-E-APLICATIVOS.md).
+- Atualizações: seguir [manutenção e continuidade](CONTINUIDADE.md), registrar código, testes, documentação e evidências.
