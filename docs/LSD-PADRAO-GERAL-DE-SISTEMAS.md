@@ -1,13 +1,15 @@
 # LSD — Padrão geral de desenvolvimento de sistemas
 
-**Versão 1.0 | 25/11/2026 | Laboratório de Sistemas e Dados — IFCE Campus Maranguape**
+**Versão 1.1 | 27/11/2026 | Laboratório de Sistemas e Dados — IFCE Campus Maranguape**
+
+Consulte a [identidade visual atual](IDENTIDADE-VISUAL.md), os [requisitos internos](REQUISITOS-SISTEMAS-INTERNOS.md) e o [manual de segurança](SEGURANCA-E-QUALIDADE.md). As métricas históricas de 25/11 não são resultados atuais.
 
 Diretriz técnica transversal para aplicações existentes e futuras: portais, sistemas administrativos, educacionais, aplicativos web e APIs. Referência cromática: home oficial https://lsd.maranguape.ifce.edu.br/. Destinatários: desenvolvedores, agentes de IA, revisores e responsáveis técnicos. Documento de desenvolvimento solicitado pelo responsável; não constitui laudo de conformidade ou política institucional homologada.
 
 ## 1. Princípios e escopo
 - Segurança, privacidade, integridade, acessibilidade e continuidade prevalecem sobre estética e pontuação.
 - Para sistemas existentes, a etapa visual permite somente fundos, cores, bordas, sombras, contraste, cores dos ícones existentes, hover, foco e seleção. Preservar layout, posição, dimensões, espaçamento, fontes, componentes, navegação, responsividade, conteúdo e marcas próprias.
-- Preservar regras de negócio, dados, cálculos, APIs, autenticação, permissões, IDs/classes funcionais, banco, integrações e stack. Não reescrever nem copiar a hero/mascote do portal.
+- Preservar regras de negócio, dados, cálculos, APIs, autenticação, permissões, IDs/classes funcionais, banco, integrações e stack. Não reescrever nem copiar a hero do portal. Ondas e mascotes isolados podem ser reutilizados mediante aprovação visual, conforme a biblioteca de exemplos.
 - Melhorias técnicas em etapa e commits separados. Mudanças estruturais, funcionais ou de segurança que alterem contratos exigem análise e autorização próprias. Sistemas novos podem propor arquitetura e layout adequados ao seu produto, com aprovação e documentação.
 - Não introduzir conteúdo fictício, métricas inventadas, dependências supérfluas ou padrões genéricos de interface. Preferir ativos reais e licenciados, componentes existentes e evolução incremental.
 - Este guia prevalece sobre orientações cromáticas e transversais antigas conflitantes. A especificação LSD 2.0 é histórica/específica do portal; seus planos não são autorização para reintroduzir funcionalidades rejeitadas em 22/11/2026.
@@ -58,8 +60,8 @@ Aplicar tokens por CSS local, mantendo a geometria dos componentes. Header/sideb
 | Requisito | Portal público | Sistema interno | API/serviço |
 |---|---|---|---|
 | Identidade visual | Sim | Sim, cosmética | Apenas UI própria |
-| SEO, sitemap e Search Console | Páginas públicas elegíveis | Não para áreas privadas | Não indexar endpoints |
-| GA4/GTM e consentimento | Condicional, opt-in | Desligado por padrão; nunca em operações sensíveis | Não instalar tags |
+| SEO, sitemap e Search Console | Páginas públicas elegíveis | Não para sistemas exclusivamente internos | Não indexar endpoints |
+| GA4/GTM e consentimento | Condicional, opt-in | Não instalar em sistemas exclusivamente internos | Não instalar tags |
 | Desempenho | PSI/Lighthouse | Lighthouse local e testes sintéticos | Latência, erros e carga |
 | Segurança, LGPD e operação | Sim | Sim | Sim |
 | Acessibilidade | Interface completa | Interface completa | Interface/documentação se houver |
@@ -99,4 +101,4 @@ Headers: validar TLS e redirecionamentos sem loop, confiança no proxy e impacto
 ## 9. Prompt de execução e manutenção
 Leia este padrão e a documentação do projeto. Inspecione o código real e classifique as rotas. Se o sistema existir, faça primeiro apenas adequação cromática: fundos, cores, bordas, sombras, contraste e estados, sem mudar layout, estrutura, funções, dados, permissões ou regras. Depois audite Q01–Q14 e implemente somente as melhorias técnicas aplicáveis e autorizadas em commits separados. Não instale Analytics ou indexação em áreas internas. Use skills pertinentes, testes com dados sintéticos, comparação antes/depois e evidências reais. Registre pendências, riscos, rollback e status; solicite autorização antes de mudanças funcionais, push e deploy. Atualize documentação e memória local.
 
-Referências: [portal](https://lsd.maranguape.ifce.edu.br/), [código LSD-SITE](https://github.com/LabSisData/LSD-SITE), [especificação histórica](LSD-2.0-ESPECIFICACAO-MESTRE.md). Acompanhar revisão vigente deste arquivo no repositório LabSisData/documentacao. Os documentos específicos SIENA/SISGECE permanecem na memória privada autorizada. Não divulgar segredos ou dados internos. A publicação deste padrão não autoriza alterações de código ou deploy de nenhum sistema.
+Referências: [portal](https://lsd.maranguape.ifce.edu.br/), [código LSD-SITE](https://github.com/LabSisData/LSD-SITE), [especificação histórica](LSD-2.0-ESPECIFICACAO-MESTRE.md). Acompanhar revisão vigente deste arquivo no repositório LabSisData/documentacao. O [manual da SIENA](sistemas/SIENA.md) integra este acervo. SISGECE e Corrige Aí seguem os requisitos internos e seus próprios manuais. Não divulgar segredos ou dados internos. A publicação deste padrão não autoriza alterações de código ou deploy de nenhum sistema.

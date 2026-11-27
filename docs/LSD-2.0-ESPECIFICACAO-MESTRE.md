@@ -1,5 +1,7 @@
 # LSD 2.0 — Especificação-Mestre de Produto, Design e Engenharia
 
+> Arquivo histórico de 15/11/2026. Consulte o [manual vigente](sistemas/LSD-SITE.md), a [identidade visual](IDENTIDADE-VISUAL.md) e o [padrão geral](LSD-PADRAO-GERAL-DE-SISTEMAS.md). O plano de redesign descartado em 22/11, o lince 3D e as propostas não aprovadas não autorizam alterações. O conteúdo abaixo foi preservado como registro histórico.
+
 **Projeto:** LSD-SITE — Laboratório de Sistemas e Dados (IFCE Campus Maranguape)  
 **Conceito:** LSD 2.0 — O Laboratório Vivo  
 **Versão desta especificação:** 1.0  
