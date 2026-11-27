@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" class="siena-grinch-art" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#d1ec64"/><stop offset=".43" stop-color="#94c63d"/><stop offset=".82" stop-color="#6b9c2b"/><stop offset="1" stop-color="#44701f"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".44" cy=".25" r=".82">
+      <stop stop-color="#c4e768"/><stop offset=".58" stop-color="#a2cd48"/><stop offset="1" stop-color="#719d2b"/>
+    </radialGradient>
+    <linearGradient id="red" x1=".2" y1="0" x2=".85" y2="1"><stop stop-color="#fa6464"/><stop offset=".4" stop-color="#dc3340"/><stop offset="1" stop-color="#8e1428"/></linearGradient>
+    <linearGradient id="trim" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".7" stop-color="#edf1f4"/><stop offset="1" stop-color="#b5c3cd"/></linearGradient>
+    <radialGradient id="pom" cx=".35" cy=".25" r=".8"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f0f4f6"/><stop offset="1" stop-color="#b9c9d1"/></radialGradient>
+    <linearGradient id="eye" x2="0" y2="1"><stop stop-color="#fff5b4"/><stop offset="1" stop-color="#f0d36d"/></linearGradient>
+    <linearGradient id="hand" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#c2e66b"/><stop offset=".55" stop-color="#93c546"/><stop offset="1" stop-color="#587f28"/></linearGradient>
+    <clipPath id="hide"><path d="M-45-55H285V170H-45Z"/></clipPath>
+    <clipPath id="eye-left"><path d="M69 104Q88 93 113 114Q113 132 94 134Q73 133 69 104Z"/></clipPath>
+    <clipPath id="eye-right"><path d="M127 114Q151 93 171 104Q167 133 146 134Q127 132 127 114Z"/></clipPath>
+    <g id="glove">
+      <path d="M30 177Q27 168 32 164Q38 160 43 168L45 169Q42 158 48 155Q55 152 59 164L60 168Q59 158 65 158Q71 158 73 168L75 171Q75 164 80 165Q86 165 87 176L87 187Q86 194 80 194Q75 194 73 188Q72 197 65 197Q59 197 57 190Q55 197 49 195Q43 194 42 187Q40 192 35 189Q30 185 30 177Z" fill="#172a20" opacity=".22" transform="translate(0 3)"/>
+      <path d="M30 177Q27 168 32 164Q38 160 43 168L45 169Q42 158 48 155Q55 152 59 164L60 168Q59 158 65 158Q71 158 73 168L75 171Q75 164 80 165Q86 165 87 176L87 187Q86 194 80 194Q75 194 73 188Q72 197 65 197Q59 197 57 190Q55 197 49 195Q43 194 42 187Q40 192 35 189Q30 185 30 177Z" fill="url(#hand)" stroke="#4c762b" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M43 169Q45 177 43 185M59 166Q61 178 58 189M73 170Q75 180 73 187" fill="none" stroke="#537e2b" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M34 168Q37 166 39 172M49 160Q53 158 55 165M65 162Q68 162 69 168M79 169Q82 169 83 175" stroke="#e1f59c" stroke-width="2" stroke-linecap="round" fill="none" opacity=".8"/>
+    </g>
+  </defs>
+  <!-- Only the head is clipped exactly at the real component edge, y=170. -->
+  <g clip-path="url(#hide)">
+    <path d="M45 112Q37 95 45 82L39 72 57 77Q65 55 93 45L88 33 106 42 120 29 130 43 149 35 147 47Q176 53 185 78L200 70 195 85Q202 103 194 115L210 109 202 130 214 127 205 144 211 148 196 154Q195 177 179 190L181 198 163 192Q143 207 120 210Q96 208 76 193L60 199 62 189Q43 175 43 155L27 148 34 142 26 127 39 130 29 111Z" fill="url(#fur)" stroke="#507b25" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M65 88Q69 57 119 54Q166 56 176 87Q181 111 174 123Q189 142 180 163Q163 186 120 189Q76 185 61 161Q54 143 67 125Q58 108 65 88Z" fill="url(#face)"/>
+    <path d="M57 91L52 83M53 118L43 113M52 145L41 142M184 92L190 84M188 118L198 113M188 146L199 141" fill="none" stroke="#5e8e2b" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    <path d="M76 89Q88 78 104 86M136 86Q153 78 165 89" fill="none" stroke="#e0f497" stroke-width="4" opacity=".55" stroke-linecap="round"/>
+    <!-- Sly yellow eyes with separately movable pupils. -->
+    <path d="M69 104Q88 93 113 114Q113 132 94 134Q73 133 69 104Z" fill="url(#eye)" stroke="#466321" stroke-width="2.2"/>
+    <path d="M127 114Q151 93 171 104Q167 133 146 134Q127 132 127 114Z" fill="url(#eye)" stroke="#466321" stroke-width="2.2"/>
+    <g clip-path="url(#eye-left)"><g data-grinch-pupil="94,118"><ellipse cx="94" cy="118" rx="9" ry="12" fill="#98452d"/><ellipse cx="94" cy="118" rx="5.4" ry="9.3" fill="#222d20"/><ellipse cx="91.5" cy="114" rx="2.4" ry="3" fill="#fffbe3"/></g><path class="grinch-lid" transform="scale(1 0)" d="M64 90H118V138H64Z" fill="#a2cd48"/></g>
+    <g clip-path="url(#eye-right)"><g data-grinch-pupil="146,118"><ellipse cx="146" cy="118" rx="9" ry="12" fill="#98452d"/><ellipse cx="146" cy="118" rx="5.4" ry="9.3" fill="#222d20"/><ellipse cx="143.5" cy="114" rx="2.4" ry="3" fill="#fffbe3"/></g><path class="grinch-lid" transform="scale(1 0)" d="M123 90H177V138H123Z" fill="#a2cd48"/></g>
+    <path d="M62 94Q77 92 83 92Q100 94 115 110L111 115Q90 102 70 103L62 106 67 100Z" fill="#416326" stroke="#35541f" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M178 94Q163 92 157 92Q140 94 125 110L129 115Q150 102 170 103L178 106 173 100Z" fill="#416326" stroke="#35541f" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M115 108Q112 119 111 126M125 108Q129 119 129 126" fill="none" stroke="#719b2e" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M107 133Q109 124 120 125Q132 125 134 134Q130 143 120 143Q110 143 107 133Z" fill="#63952e" stroke="#486f26" stroke-width="1.6"/>
+    <path d="M111 131Q119 127 126 130" fill="none" stroke="#c4e86d" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M77 145Q80 149 86 150M158 149Q166 146 168 140" fill="none" stroke="#658d2a" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M84 151Q111 171 141 159Q157 153 166 143Q159 168 128 172Q99 175 84 151Z" fill="#416629"/>
+    <path d="M90 155Q126 170 156 153Q145 164 130 166Q104 170 90 155Z" fill="#f5ebc6"/>
+    <path d="M84 151Q111 171 141 159Q157 153 166 143" fill="none" stroke="#385623" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M66 135Q71 130 77 132M165 132Q172 130 176 134" fill="none" stroke="#dbef8b" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    <!-- Soft cartoon Santa hat, seated on the original head. -->
+    <g class="grinch-hat">
+      <path d="M67 60Q67 29 87 16Q111 1 143 10Q174 18 182 57L177 68 67 69Z" fill="url(#red)" stroke="#8f2030" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M108 12Q82 8 63 19Q45 30 46 56L59 58Q68 35 91 36Z" fill="url(#red)" stroke="#982335" stroke-width="2"/>
+      <path d="M87 22Q114 6 142 17Q161 23 169 42" fill="none" stroke="#ff9a8c" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+      <path d="M70 59Q114 42 176 56Q184 59 185 69Q185 78 175 81Q123 67 72 81Q61 83 58 74Q55 66 70 59Z" fill="url(#trim)" stroke="#b6c5ce" stroke-width="1.8"/>
+      <path d="M67 65Q117 48 173 62" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".84"/>
+      <path d="M52 45Q58 44 62 50Q68 51 69 57Q71 64 66 69Q62 76 55 73Q48 77 42 72Q35 69 36 62Q32 55 39 51Q43 45 52 45Z" fill="url(#pom)" stroke="#b8c6cf" stroke-width="1.6"/>
+    </g>
+  </g>
+  <!-- Original interface stays unobstructed: only the fingers cross y=170. -->
+  <g class="grinch-hands"><use href="#glove"/><use href="#glove" transform="translate(240 0) scale(-1 1)"/></g>
+</svg>
