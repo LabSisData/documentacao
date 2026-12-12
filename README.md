@@ -15,6 +15,10 @@ Laboratório de Sistemas e Dados, IFCE Campus Maranguape. Manual de referência 
 | [Manutenção e continuidade](docs/CONTINUIDADE.md) | Rotina de trabalho, revisão, documentação e passagem de conhecimento |
 | [Galeria e componentes](assets/README.md) | Referências visuais e arquivos reutilizáveis |
 
+## Imagens
+
+A [galeria de imagens](assets/README.md#imagens) reúne marcas, fotografias, ilustrações e capturas do LSD. Para interfaces web, baixe a [logo oficial em SVG](assets/logo-lsd.svg), que pode ser redimensionada sem perder nitidez.
+
 ## Código de referência
 
 | Sistema | Revisão consultada em 27/11/2026 |
